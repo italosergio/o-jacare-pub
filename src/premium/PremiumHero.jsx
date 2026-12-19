@@ -32,8 +32,8 @@ export default function PremiumHero({ sectionRef, imgRef, contentRef }) {
             <span className="p-w"><span>Pub</span></span>
           </h1>
           <p className="p-sub">
-            Comer, beber e ouvir música na orla do Rio Preguiças: <strong>peixada com pirão</strong>,
-            pizza, chopp gelado e caipirinha — do almoço à meia-noite.
+            Peixada com pirão, pizza e música ao vivo na orla do Rio Preguiças —
+            do almoço à meia-noite.
           </p>
           <div>
             <span className="p-status">
@@ -41,7 +41,6 @@ export default function PremiumHero({ sectionRef, imgRef, contentRef }) {
               <span>{open ? 'Aberto agora · fecha à meia-noite' : 'Abre hoje às 11h · até meia-noite'}</span>
             </span>
           </div>
-          <div className="p-scroll-hint">Role para entrar</div>
         </div>
       </div>
     </section>

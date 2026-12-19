@@ -7,7 +7,7 @@ export default function Footer() {
         <div className="foot">
           <span>
             <strong style={{ color: 'var(--ink)' }}>O Jacaré Pub</strong> · Av. Beira
-            Rio, centro — Barreirinhas/MA · todos os dias, 11h–00h
+            Rio, 109, centro — Barreirinhas/MA · todos os dias, 11h–00h
           </span>
           <span>
             <a href={INSTAGRAM_URL} target="_blank" rel="noopener">

@@ -100,7 +100,7 @@
 .p-dish .p-ph{height:190px;overflow:hidden}
 .p-dish .p-ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}
 .p-dish:hover .p-ph img{transform:scale(1.08)}
-.p-dish-.premium{padding:20px;display:flex;flex-direction:column;gap:7px;flex:1}
+.p-dish-body{padding:20px;display:flex;flex-direction:column;gap:7px;flex:1}
 .p-dish-tag{align-self:flex-start;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;
   color:#9a6414;border:1px solid rgba(232,163,61,.65);border-radius:999px;padding:4px 10px}
 .p-dish h3{font-size:19px;line-height:1.25}
@@ -224,9 +224,53 @@
 
 /* integração: troca de versão + resets de escopo */
 .premium{position:relative;min-height:100svh;overflow-x:clip}
-.premium section{padding:0}
 .premium .p-switch{display:inline-flex;align-items:center;gap:7px;background:transparent;color:#fff;
   border:1.5px solid rgba(255,255,255,.75);border-radius:999px;padding:9px 16px;min-height:40px;
   font-weight:800;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
 .premium .p-switch:hover{background:#fff;color:#000}
 @media(max-width:720px){.premium .p-links{gap:12px}.premium .p-switch{padding:8px 12px;font-size:.72rem}}
+
+/* ===== revisão de design Premium (19/12/2026) =====
+   Hero limpa e legível, respiro lateral consistente, menu legível. */
+
+/* âncoras não ficam sob o menu fixo */
+.premium section[id]{scroll-margin-top:88px}
+
+/* menu: sem mix-blend (ilegível sobre foto clara); gradiente + sombra */
+.p-nav{mix-blend-mode:normal;
+  background:linear-gradient(180deg,rgba(5,12,7,.72),rgba(5,12,7,.28) 70%,transparent);
+  text-shadow:0 1px 10px rgba(0,0,0,.65);padding-bottom:30px}
+.p-nav .p-links a{opacity:.92}
+.p-nav .p-links a:hover{opacity:1;text-decoration:underline;text-underline-offset:6px}
+
+/* hero: foto tratada (escurecida) para o texto mandar na cena */
+.p-hero img.p-bg{filter:brightness(.46) saturate(.82) contrast(1.06)}
+.p-hero .p-veil{background:
+  linear-gradient(90deg,rgba(5,12,7,.72),rgba(5,12,7,.18) 62%,transparent),
+  linear-gradient(180deg,rgba(5,12,7,.55),transparent 30%,transparent 42%,rgba(5,12,7,.94))}
+.p-hero .p-content{text-align:left;max-width:880px;
+  padding:0 clamp(24px,6vw,72px) clamp(48px,8vh,84px)}
+.p-hero .p-place{font-size:.72rem;letter-spacing:.38em;color:#ffe9bd;
+  text-shadow:0 1px 12px rgba(0,0,0,.8)}
+.p-hero h1{font-size:clamp(3.6rem,10.5vw,9.5rem);line-height:.94;
+  text-shadow:0 6px 44px rgba(0,0,0,.55)}
+/* respiro no topo da máscara para o acento de JACARÉ não ser cortado */
+.p-hero h1 .p-w{padding-top:.14em;margin-top:-.14em}
+.p-hero p.p-sub{margin:10px 0 0;max-width:520px;color:#fff;font-size:clamp(1.02rem,2vw,1.18rem);
+  line-height:1.65;text-shadow:0 2px 16px rgba(0,0,0,.75)}
+.p-status{margin-top:26px;background:rgba(5,12,7,.62);border-color:rgba(255,255,255,.35);
+  color:#fff;backdrop-filter:blur(10px)}
+
+/* respiro lateral consistente + largura máxima de leitura */
+.p-light,.p-night{padding:clamp(76px,11vh,124px) clamp(24px,6vw,72px)}
+.p-light>*,.p-night>*{max-width:1240px;margin-inline:auto}
+.p-light .p-hand,.p-night .p-hand{margin-bottom:10px}
+.p-light h2,.p-night h2{letter-spacing:.01em}
+.p-light .p-lead{font-size:1.08rem}
+
+/* galeria: anotação sem encostar no título */
+.p-gallery .p-hand{margin-bottom:14px;padding-left:clamp(26px,6vw,74px)}
+.p-gallery h2{margin:0 0 34px}
+
+/* barra do pedido não cobre o rodapé */
+.premium:has(.p-order-bar) .p-footer{padding-bottom:180px}

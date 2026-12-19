@@ -60,7 +60,7 @@ export default function OndeFica() {
                 <PinIcon />
                 <span>
                   <small>Endereço</small>
-                  <b>Av. Beira Rio, centro — Barreirinhas/MA</b>
+                  <b>Av. Beira Rio, 109, centro — Barreirinhas/MA</b>
                 </span>
               </a>
               <a href={waLink()} target="_blank" rel="noopener">

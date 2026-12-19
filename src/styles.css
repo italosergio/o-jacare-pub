@@ -223,3 +223,17 @@ footer{border-top:1px solid var(--line);padding:38px 0 46px;color:var(--faint);f
   .order-bar{flex-wrap:wrap}
   .order-bar .btn{flex:1;justify-content:center}
 }
+
+/* âncoras não ficam sob o cabeçalho fixo */
+section[id]{scroll-margin-top:78px}
+/* barra do pedido não cobre o rodapé */
+body:has(.order-bar) footer{padding-bottom:170px}
+/* lightbox com navegação */
+.lightbox .lb-close{top:18px;right:18px}
+.lightbox .lb-nav{top:50%;transform:translateY(-50%);font-size:30px;line-height:1}
+.lightbox .lb-prev{left:18px;right:auto}
+.lightbox .lb-next{right:18px}
+.lightbox .lb-nav:hover,.lightbox .lb-close:hover{background:rgba(255,255,255,.2)}
+.lb-figure{margin:0;text-align:center}
+.lb-figure figcaption{color:#e7d9bd;font-weight:700;margin-top:14px;font-size:15px}
+@media (max-width:560px){.lightbox .lb-prev{left:8px}.lightbox .lb-next{right:8px}}

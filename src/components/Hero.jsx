@@ -58,7 +58,7 @@ export default function Hero() {
               <b>4,2</b> · 328 avaliações no TripAdvisor
             </span>
             <span>
-              <b>Av. Beira Rio</b> · centro de Barreirinhas
+              <b>Av. Beira Rio, 109</b> · centro de Barreirinhas
             </span>
             <span>
               <b>11h–00h</b> · todos os dias

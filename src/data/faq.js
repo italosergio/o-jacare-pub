@@ -22,6 +22,6 @@ export const FAQ = [
   {
     question: 'Como chego lá?',
     answer:
-      'O Jacaré fica na Av. Beira Rio, no centro de Barreirinhas, na orla do Rio Preguiças — rua asfaltada, acesso fácil de carro e a poucos minutos a pé das pousadas do centro.',
+      'O Jacaré fica na Av. Beira Rio, 109, no centro de Barreirinhas, na orla do Rio Preguiças — rua asfaltada, acesso fácil de carro e a poucos minutos a pé das pousadas do centro.',
   },
 ];
