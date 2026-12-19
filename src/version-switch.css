@@ -1,0 +1,79 @@
+/* Modal inicial de escolha de versão + botão de troca no menu da Clássica. */
+
+.version-overlay{
+  position:fixed;inset:0;z-index:100;display:grid;place-items:center;
+  padding:18px;background:rgba(5,13,7,.72);backdrop-filter:blur(8px);
+  animation:versionFade .3s ease;
+}
+@keyframes versionFade{from{opacity:0}to{opacity:1}}
+.version-dialog{
+  position:relative;width:min(680px,100%);max-height:calc(100svh - 36px);overflow:auto;
+  background:#0d1f13;color:#f3ead9;border:1px solid rgba(243,234,217,.22);
+  border-radius:26px;padding:clamp(26px,5vw,42px);
+  box-shadow:0 40px 90px rgba(0,0,0,.6);
+  animation:versionUp .45s cubic-bezier(.2,.9,.3,1.15);
+  font-family:"Archivo",system-ui,sans-serif;
+}
+@keyframes versionUp{from{opacity:0;transform:translateY(34px) scale(.98)}to{opacity:1;transform:none}}
+.version-close{
+  position:absolute;top:14px;right:14px;width:42px;height:42px;border-radius:50%;
+  border:1px solid rgba(243,234,217,.3);background:transparent;color:#f3ead9;
+  font-size:17px;line-height:1;display:grid;place-items:center;
+}
+.version-close:hover{background:rgba(243,234,217,.12)}
+.version-hand{
+  font-family:"Caveat",cursive;font-size:1.7rem;color:#8fd14f;
+  display:block;transform:rotate(-1.5deg);
+}
+.version-dialog h2{
+  font-family:"Bebas Neue",sans-serif;font-weight:400;
+  font-size:clamp(2.2rem,6vw,3.2rem);line-height:1;margin:4px 0 8px;color:#fffdf7;
+}
+.version-dialog>p{color:#b9c8b4;line-height:1.6;max-width:34em}
+.version-options{
+  display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px;
+}
+@media(max-width:560px){.version-options{grid-template-columns:1fr}}
+.version-option{
+  position:relative;text-align:left;border:1.5px solid rgba(243,234,217,.22);
+  background:#12261a;color:#f3ead9;border-radius:20px;overflow:hidden;padding:0;
+  display:flex;flex-direction:column;font-family:inherit;cursor:pointer;
+  transition:border-color .15s,transform .15s;
+}
+.version-option:hover{border-color:#8fd14f;transform:translateY(-3px)}
+.version-option:focus-visible,.version-close:focus-visible{
+  outline:3px solid #e8a33d;outline-offset:2px;
+}
+.version-option img{width:100%;height:132px;object-fit:cover;display:block}
+.version-option-body{display:flex;flex-direction:column;gap:6px;padding:18px;flex:1}
+.version-option-body b{
+  font-family:"Bebas Neue",sans-serif;font-weight:400;font-size:1.65rem;
+  letter-spacing:.03em;line-height:1;color:#fffdf7;
+}
+.version-option-body small{color:#b9c8b4;font-size:.93rem;line-height:1.55;flex:1}
+.version-cta{font-weight:800;color:#8fd14f;font-size:.95rem;margin-top:6px}
+.version-option-premium .version-cta{color:#e8a33d}
+.version-badge{
+  position:absolute;top:12px;left:12px;background:#d8232a;color:#fff;
+  font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;
+  border-radius:999px;padding:5px 11px;
+}
+.version-note{margin-top:18px;font-size:.85rem;color:#8fa184;text-align:center}
+@media(prefers-reduced-motion:reduce){
+  .version-overlay,.version-dialog{animation:none}
+  .version-option{transition:none}
+  .version-option:hover{transform:none}
+}
+
+/* botão "Versão Premium" no menu da Clássica (visível também no celular) */
+.version-switch-btn{
+  display:inline-flex;align-items:center;gap:7px;white-space:nowrap;
+  border:1.5px solid var(--amber);background:transparent;color:var(--amber);
+  border-radius:999px;padding:10px 16px;min-height:44px;
+  font-weight:800;font-size:14.5px;font-family:inherit;cursor:pointer;
+  transition:background .15s,color .15s;
+}
+.version-switch-btn:hover{background:var(--amber);color:#08130c}
+@media(max-width:560px){
+  .version-switch-btn{padding:9px 12px;font-size:13.5px}
+}
