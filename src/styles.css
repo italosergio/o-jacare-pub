@@ -239,3 +239,5 @@ body:has(.order-bar) footer{padding-bottom:170px}
 @media (max-width:560px){.lightbox .lb-prev{left:8px}.lightbox .lb-next{right:8px}}
 
 .logo-img{width:52px;height:52px;border-radius:50%;object-fit:cover}
+
+.logo-img,.p-logo-img{width:auto;height:54px;border-radius:0;object-fit:contain}

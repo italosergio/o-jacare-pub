@@ -308,3 +308,5 @@
 .p-hero-logo{position:absolute;left:50%;top:42%;width:min(620px,82vw);transform:translate(-50%,-50%);z-index:3;pointer-events:none;filter:drop-shadow(0 18px 44px rgba(0,0,0,.65));will-change:transform,opacity}
 
 .p-hero-logo{opacity:0;transform:translate(-50%,-50%) scale(.55)}
+
+.logo-img,.p-logo-img{width:auto;height:54px;border-radius:0;object-fit:contain}

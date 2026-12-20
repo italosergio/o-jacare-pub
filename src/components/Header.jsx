@@ -6,7 +6,7 @@ export default function Header({ onSwitchVersion }) {
     <header>
       <div className="wrap bar">
         <a className="logo" href="#topo" aria-label="O Jacaré Pub — início">
-<img className="logo-img" src="/images/logo-o-jacare-pub.webp" alt="Logo O Jacaré Pub" />
+<img className="logo-img" src="/images/logo-o-jacare-hd-transparente.webp" alt="Logo O Jacaré Pub" />
           <span className="logo-name">
             O Jacaré<small>Pub · Restaurante · Pizza</small>
           </span>
