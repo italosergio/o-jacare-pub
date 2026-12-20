@@ -324,3 +324,7 @@
 .menu-aberto a,.menu-aberto button,.p-menu-aberto a,.p-menu-aberto button{color:#fff;text-decoration:none;background:transparent;border:0;text-align:left;font:inherit;font-weight:700;padding:13px 14px;border-radius:10px;cursor:pointer;display:flex;align-items:center;gap:10px}
 .menu-aberto a:hover,.menu-aberto button:hover,.p-menu-aberto a:hover,.p-menu-aberto button:hover{background:rgba(143,209,79,.16)}
 .menu-aberto svg{width:20px;height:20px;color:#fff;fill:#fff}
+
+.p-nav{background:transparent!important;overflow:visible;text-shadow:0 1px 12px rgba(0,0,0,.7)}
+.p-hamburguer{border:0!important;border-radius:0!important;background:transparent!important;width:44px;height:44px;gap:7px}
+.p-hamburguer span{width:26px;height:2px;background:#fff;box-shadow:0 1px 8px rgba(0,0,0,.7)}
