@@ -304,3 +304,5 @@
 .p-brand{display:inline-flex;align-items:center;gap:12px}
 .p-logo-img{width:54px;height:54px;border-radius:50%;object-fit:cover}
 .p-summary .p-send,.p-summary .p-send svg,.p-order-bar .p-send,.p-order-bar .p-send svg{color:#ffffff!important;fill:#ffffff}
+
+.p-hero-logo{position:absolute;left:50%;top:42%;width:min(620px,82vw);transform:translate(-50%,-50%);z-index:3;pointer-events:none;filter:drop-shadow(0 18px 44px rgba(0,0,0,.65));will-change:transform,opacity}

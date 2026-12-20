@@ -11,7 +11,7 @@ function useOpenStatus() {
 }
 
 /** Abertura em tela cheia: foto da Beira Rio com zoom ligado à rolagem. */
-export default function PremiumHero({ sectionRef, imgRef, contentRef }) {
+export default function PremiumHero({ sectionRef, imgRef, contentRef, logoRef }) {
   const open = useOpenStatus();
   return (
     <section className="p-hero-scroll" id="topo" ref={sectionRef}>
@@ -24,6 +24,7 @@ export default function PremiumHero({ sectionRef, imgRef, contentRef }) {
           fetchPriority="high"
         />
         <div className="p-veil" />
+        <img className="p-hero-logo" ref={logoRef} src="/images/logo-o-jacare-hd-transparente.webp" alt="Logo O Jacaré — Restaurante, Pub e Pizza" />
         <div className="p-content" ref={contentRef}>
           <div className="p-place">Beira Rio · Barreirinhas · Lençóis Maranhenses</div>
           <h1>
