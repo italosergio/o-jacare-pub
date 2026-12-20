@@ -316,3 +316,11 @@
 .p-summary .p-send,.p-order-bar .p-send,.order-bar .send{color:#ffffff!important;opacity:1!important}
 .p-summary .p-send svg,.p-order-bar .p-send svg{color:#ffffff!important;fill:#ffffff!important;opacity:1!important}
 .p-summary .p-send[aria-disabled="true"]{opacity:1!important;background:#22b358}
+
+.hamburguer,.p-hamburguer{margin-left:auto;background:transparent;border:1.5px solid rgba(255,255,255,.55);border-radius:12px;width:48px;height:48px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;cursor:pointer}
+.hamburguer span,.p-hamburguer span{display:block;width:22px;height:2.5px;background:#fff;border-radius:2px}
+.bar,.p-nav{position:relative}
+.menu-aberto,.p-menu-aberto{position:absolute;top:calc(100% + 10px);right:16px;z-index:80;display:flex;flex-direction:column;min-width:230px;background:#0d2413;border:1px solid rgba(143,209,79,.4);border-radius:16px;padding:10px;box-shadow:0 24px 50px rgba(0,0,0,.55)}
+.menu-aberto a,.menu-aberto button,.p-menu-aberto a,.p-menu-aberto button{color:#fff;text-decoration:none;background:transparent;border:0;text-align:left;font:inherit;font-weight:700;padding:13px 14px;border-radius:10px;cursor:pointer;display:flex;align-items:center;gap:10px}
+.menu-aberto a:hover,.menu-aberto button:hover,.p-menu-aberto a:hover,.p-menu-aberto button:hover{background:rgba(143,209,79,.16)}
+.menu-aberto svg{width:20px;height:20px;color:#fff;fill:#fff}
