@@ -310,3 +310,5 @@
 .p-hero-logo{opacity:0;transform:translate(-50%,-50%) scale(.55)}
 
 .logo-img,.p-logo-img{width:auto;height:54px;border-radius:0;object-fit:contain}
+
+.foot-logo,.p-foot-logo{height:110px;width:auto;object-fit:contain;margin-bottom:18px}

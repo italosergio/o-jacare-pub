@@ -22,7 +22,6 @@ export default function PremiumApp({ selected, onToggle, onSwitchVersion }) {
   const heroSectionRef = useRef(null);
   const heroImgRef = useRef(null);
   const heroContentRef = useRef(null);
-  const heroLogoRef = useRef(null);
   const manifestoRef = useRef(null);
   const wordsRef = useRef(null);
   const galleryRef = useRef(null);
@@ -53,12 +52,7 @@ export default function PremiumApp({ selected, onToggle, onSwitchVersion }) {
       // hero: zoom + texto some
       const hp = sectionProgress(heroSectionRef.current);
       if (heroImgRef.current) {
-        heroImgRef.current.style.transform = `scale(${1.08 - hp * 0.08 + hp * hp * 0.18}) translateY(${hp * 4}%)`;
-      }
-      if (heroLogoRef.current) {
-        const lp = clamp((hp - 0.12) / 0.88);
-        heroLogoRef.current.style.transform = `translate(-50%, -50%) scale(${0.55 + lp * lp * 3.65})`;
-        heroLogoRef.current.style.opacity = String(clamp(lp * 3) * (1 - clamp((lp - 0.72) * 3.2)));
+        heroImgRef.current.style.transform = `scale(${1.18 - hp * 0.18 + hp * hp * 0.55}) translateY(${hp * 6}%)`;
       }
       if (heroContentRef.current) {
         heroContentRef.current.style.opacity = String(1 - clamp(hp * 2.2));
@@ -115,7 +109,7 @@ export default function PremiumApp({ selected, onToggle, onSwitchVersion }) {
         <PremiumHero
           sectionRef={heroSectionRef}
           imgRef={heroImgRef}
-          contentRef={heroContentRef} logoRef={heroLogoRef}
+          contentRef={heroContentRef}
         />
         <Manifesto sectionRef={manifestoRef} wordsRef={wordsRef} />
         <HorizontalGallery sectionRef={galleryRef} trackRef={trackRef} />

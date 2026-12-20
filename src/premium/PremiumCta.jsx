@@ -33,7 +33,7 @@ export default function PremiumCta({ imgRef }) {
       </section>
 
       <div className="p-footer">
-        <div className="p-brand">O JACARÉ PUB</div>
+        <img className="p-foot-logo" src="/images/logo-o-jacare-hd-transparente.webp" alt="Logo O Jacaré Pub" />
         Av. Beira Rio, 109, centro — Barreirinhas/MA · todos os dias, 11h–00h
         <br />
         <a href={INSTAGRAM_URL} target="_blank" rel="noopener">

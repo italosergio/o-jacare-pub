@@ -4,6 +4,7 @@ export default function Footer() {
   return (
     <footer>
       <div className="wrap">
+        <img className="foot-logo" src="/images/logo-o-jacare-hd-transparente.webp" alt="Logo O Jacaré Pub" />
         <div className="foot">
           <span>
             <strong style={{ color: 'var(--ink)' }}>O Jacaré Pub</strong> · Av. Beira

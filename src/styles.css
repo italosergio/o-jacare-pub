@@ -241,3 +241,5 @@ body:has(.order-bar) footer{padding-bottom:170px}
 .logo-img{width:52px;height:52px;border-radius:50%;object-fit:cover}
 
 .logo-img,.p-logo-img{width:auto;height:54px;border-radius:0;object-fit:contain}
+
+.foot-logo,.p-foot-logo{height:110px;width:auto;object-fit:contain;margin-bottom:18px}
