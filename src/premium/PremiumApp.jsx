@@ -56,8 +56,9 @@ export default function PremiumApp({ selected, onToggle, onSwitchVersion }) {
         heroImgRef.current.style.transform = `scale(${1.08 - hp * 0.08 + hp * hp * 0.18}) translateY(${hp * 4}%)`;
       }
       if (heroLogoRef.current) {
-        heroLogoRef.current.style.transform = `translate(-50%, -50%) scale(${1 + hp * hp * 3.2})`;
-        heroLogoRef.current.style.opacity = String(1 - clamp((hp - 0.55) * 2.4));
+        const lp = clamp((hp - 0.12) / 0.88);
+        heroLogoRef.current.style.transform = `translate(-50%, -50%) scale(${0.55 + lp * lp * 3.65})`;
+        heroLogoRef.current.style.opacity = String(clamp(lp * 3) * (1 - clamp((lp - 0.72) * 3.2)));
       }
       if (heroContentRef.current) {
         heroContentRef.current.style.opacity = String(1 - clamp(hp * 2.2));
