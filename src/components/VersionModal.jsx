@@ -52,7 +52,7 @@ export default function VersionModal({ onChoose }) {
   return (
     <div
       className="version-overlay"
-      onMouseDown={(event) => {
+      onClick={(event) => {
         if (event.target === event.currentTarget) onChoose('classica');
       }}
     >

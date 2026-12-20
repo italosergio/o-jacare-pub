@@ -77,3 +77,6 @@
 @media(max-width:560px){
   .version-switch-btn{padding:9px 12px;font-size:13.5px}
 }
+
+.version-overlay{z-index:200}
+.version-close{width:52px;height:52px;font-size:22px;z-index:5;cursor:pointer;background:rgba(255,255,255,.1);color:#fff}
