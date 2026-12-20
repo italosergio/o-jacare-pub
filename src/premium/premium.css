@@ -283,3 +283,11 @@
 .p-footer a{color:#e7d9bd}
 .p-gallery h2,.p-night h2,.p-manifesto{color:var(--cream)}
 .p-scroll-hint{color:#ffe9bd}
+
+/* títulos das seções claras: cor explícita e forte */
+.premium .p-light{background:#f3ead9;color:#12261a}
+.premium .p-light h2,.premium .p-light h3,.premium .p-faq h3{color:#12261a}
+.premium .p-light h2 em{color:#c81e24}
+.premium .p-light .p-lead{color:#33452f}
+.premium .p-light .p-hand{color:#3d7019}
+.premium .p-dish h4,.premium .p-info-card h3{color:#12261a}
