@@ -291,3 +291,11 @@
 .premium .p-light .p-lead{color:#33452f}
 .premium .p-light .p-hand{color:#3d7019}
 .premium .p-dish h4,.premium .p-info-card h3{color:#12261a}
+
+/* textos em branco (pedido 20/12/2026) */
+.premium{--muted:#ffffff;--faint:#f3ead9}
+.p-row p,.p-stat span,.p-summary .p-empty,.p-summary .p-hint,.p-footer,.p-footer .p-conceito{color:#ffffff}
+.p-footer a{color:#ffffff}
+.premium .p-light h2,.premium .p-light h3,.premium .p-faq h3,.premium .p-dish h4,.premium .p-info-card h3{color:#ffffff}
+.premium .p-light .p-lead{color:#ffffff}
+.p-summary h3,.p-summary .p-hand{color:#ffffff}
