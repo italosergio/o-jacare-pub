@@ -4,7 +4,8 @@ export default function PremiumNav({ onSwitchVersion }) {
   return (
     <div className="p-nav">
       <a className="p-brand" href="#topo" aria-label="O Jacaré Pub — início">
-        O JACARÉ<small>Pub · Restaurante · Pizza</small>
+        <img className="p-logo-img" src="/images/logo-o-jacare-pub.webp" alt="Logo O Jacaré Pub" />
+        <span>O JACARÉ<small>Pub · Restaurante · Pizza</small></span>
       </a>
       <nav className="p-links" aria-label="Seções">
         <a href="#cardapio">Cardápio</a>

@@ -299,3 +299,8 @@
 .premium .p-light h2,.premium .p-light h3,.premium .p-faq h3,.premium .p-dish h4,.premium .p-info-card h3{color:#ffffff}
 .premium .p-light .p-lead{color:#ffffff}
 .p-summary h3,.p-summary .p-hand{color:#ffffff}
+
+
+.p-brand{display:inline-flex;align-items:center;gap:12px}
+.p-logo-img{width:54px;height:54px;border-radius:50%;object-fit:cover}
+.p-summary .p-send,.p-summary .p-send svg,.p-order-bar .p-send,.p-order-bar .p-send svg{color:#ffffff!important;fill:#ffffff}
