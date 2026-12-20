@@ -274,3 +274,12 @@
 
 /* barra do pedido não cobre o rodapé */
 .premium:has(.p-order-bar) .p-footer{padding-bottom:180px}
+
+/* contraste: textos claros nas seções escuras (20/12/2026) */
+.premium{--muted:#d7e4d2;--faint:#b7c9ae;--red:#ff4d55}
+.p-manifesto,.p-gallery,.p-night,.p-cta{color:var(--sand)}
+.p-row p,.p-stat span,.p-summary .p-empty{color:#d7e4d2}
+.p-summary .p-hint,.p-footer,.p-footer .p-conceito{color:#b7c9ae}
+.p-footer a{color:#e7d9bd}
+.p-gallery h2,.p-night h2,.p-manifesto{color:var(--cream)}
+.p-scroll-hint{color:#ffe9bd}
